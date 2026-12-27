@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pokja Pertanian · Dashboard Program CSA JAPESDA</title>
+<meta name="description" content="Dashboard capaian Program Pertanian Cerdas Iklim JAPESDA di Desa Ilomata dan Suka Makmur, Kuartal II Tahun Kedua (Juli–Oktober 2026).">
+<link rel="icon" href="assets/img/logo-japesda.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="tani">
+<header class="topbar"><div class="in">
+  <a class="brand" href="index.html"><img src="assets/img/logo-japesda.png" alt="JAPESDA"><span>Dashboard Program CSA<small>Desa Ilomata &amp; Suka Makmur · Q2 Tahun Kedua</small></span></a>
+  <button class="burger" aria-label="Menu">☰</button>
+  <nav class="nav"><a href="index.html" data-p="index">Ringkasan</a><a href="dana-ketahanan.html" data-p="dana">Pokja Dana Ketahanan & Ekonomi</a><a href="smart-patrol.html" data-p="patrol">Pokja SMART Patrol</a><a href="pertanian.html" data-p="tani">Pokja Pertanian</a><a href="perhutanan-sosial.html" data-p="ps">Hutan Desa</a></nav>
+</div></header>
+<div class="hero" style="background-image:url('assets/img/foto-sensus.jpg')"><div class="in">
+  <span class="kicker">Pokja Pertanian</span>
+  <h1>Bibit diuji kemarau terpanjang: air yang sampai ke akar menentukan</h1>
+  <p>Hasil sensus tanaman Oktober 2026 dan praktik pertanian cerdas iklim di lahan petani Desa Ilomata dan Suka Makmur.</p>
+  <div class="meta">Periode pelaporan: 1 Juli – 31 Oktober 2026 · Sumber: Laporan Perkembangan Kuartal II Tahun Kedua JAPESDA</div>
+</div></div>
+<main>
+
+<section class="reveal">
+  <h2><span class="tag">Output 3</span>Pertanian cerdas iklim dan rehabilitasi lahan</h2>
+  <p class="lead">Baseline monitoring tanaman 17–31 Oktober 2026 memakai sensus tanaman (Avenza Maps) dan wawancara 53 petani (KoboToolbox) terhadap 2.011 bibit yang dibagikan pada Mei 2026.</p>
+  <div class="grid g4">
+    <div class="card kpi tanah"><div class="lbl">Persentase tumbuh</div>
+<div class="val"><span data-count="14.5" data-dec="1" data-pre="" data-suf="%">0</span></div><div class="note">292 dari 2.011 bibit hidup saat sensus</div></div>
+    <div class="card kpi hutan"><div class="lbl">Penerima bibit</div>
+<div class="val"><span data-count="66" data-dec="0" data-pre="" data-suf="">0</span></div><div class="note">45 petani baseline + 21 dari data Petani Penggerak</div></div>
+    <div class="card kpi "><div class="lbl">Lahan dimonitoring</div>
+<div class="val"><span data-count="26.42" data-dec="2" data-pre="" data-suf="">0</span><small>ha</small></div><div class="note">60 lahan: Ilomata 19,87 ha · Suka Makmur 6,56 ha</div></div>
+    <div class="card kpi emas"><div class="lbl">Bibit di persemaian</div>
+<div class="val"><span data-count="1164" data-dec="0" data-pre="" data-suf="">0</span></div><div class="note">Siap untuk penyulaman saat musim hujan</div></div>
+  </div>
+</section>
+
+
+<section class="reveal">
+  <h2>Perkembangan dari awal program hingga sensus terakhir</h2>
+  <p class="lead">Perjalanan bibit dan lahan petani sejak tahun pertama sampai sensus tanaman Oktober 2026. Sensus tanaman baru dilakukan satu kali (Oktober 2026); perkembangan kondisi lahan di antaranya dipantau dari citra satelit melalui Google Earth Engine.</p>
+  <div class="card"><ul class="timeline">
+    <li><div class="d">Mei 2025 – April 2026 · Tahun pertama</div>45 petani baseline menerapkan praktik CSA</li>
+    <li><div class="d">14–16 Mei 2026</div>3.943 bibit dari BPDAS dan CV. Farzana Tirta masuk ke persemaian desa</li>
+    <li><div class="d">Mei – Juni 2026</div>Distribusi bibit kepada 45 petani baseline (Berita Acara)</li>
+    <li><div class="d">Pertengahan Juni 2026</div>Lahan petani di-tracking GPS: 17,91 ha</li>
+    <li><div class="d">Juli – September 2026</div>Kemarau panjang: 41 hari berturut-turut tanpa hujan, curah hujan hanya 10–11% dari normal</li>
+    <li><div class="d">September 2026</div>Data penyaluran bibit PUMK oleh Petani Penggerak: 21 penerima lain tercatat (total 66)</li>
+    <li><div class="d">17–31 Oktober 2026</div>Sensus tanaman 60 lahan (26,42 ha): 292 dari 2.011 bibit hidup (14,5%)</li>
+    <li><div class="d">November 2026</div>1.164 bibit masih hidup di persemaian</li>
+    <li class="next"><div class="d">Desember 2026 – Februari 2027</div>Penyulaman saat musim hujan, lalu sensus tanaman berikutnya</li>
+  </ul></div>
+</section>
+
+<section class="reveal">
+  <h3 style="color:var(--hutan);font-size:20px;margin:0 0 6px">Kondisi vegetasi lahan per bulan</h3>
+  <p class="lead">Geser atau putar bulan untuk melihat perubahan kelembapan vegetasi (NDMI) atau kehijauan (NDVI) di setiap lahan, membandingkan musim 2025 dan 2026. Klik lahan untuk melihat grafiknya.</p>
+  <div class="maptools" id="tsTools">
+    <button class="on" data-v="1">Kelembapan (NDMI)</button><button data-v="0">Kehijauan (NDVI)</button>
+    <span style="width:12px"></span>
+    <button id="play">▶ Putar</button>
+    <input type="range" id="slider" min="0" max="13" value="13" style="flex:1;min-width:180px;accent-color:#2c5a40">
+    <b id="bulanLbl" style="min-width:90px;align-self:center;color:var(--hutan)"></b>
+  </div>
+  <div class="side">
+    <div id="mapTs" class="map"></div>
+    <div class="card"><h3 id="tsTitle">Rata-rata semua lahan</h3><p class="sub" id="tsSub">Klik lahan di peta untuk melihat lahan tertentu</p><div style="height:300px"><canvas id="chTs"></canvas></div></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="grid g2">
+    <div class="card"><h3>Curah hujan bulanan 2026 dibanding normal</h3><p class="sub">CHIRPS, rata-rata wilayah lahan (mm per bulan)</p>
+      <div class="tabs" id="tabIk"><button class="on" data-d="CTI">Ilomata (CTI)</button><button data-d="HML">Suka Makmur (HML)</button></div>
+      <div class="chart"><canvas id="chHujan"></canvas></div></div>
+    <div class="card"><h3>Lengas tanah 2026 dibanding normal</h3><p class="sub">ERA5-Land, kelembapan tanah lapisan atas (m³/m³)</p><div class="chart" style="margin-top:46px"><canvas id="chLengas"></canvas></div></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <h2>Peta sensus tanaman</h2>
+  <p class="lead">Warna lahan menunjukkan persentase tumbuh. Nyalakan titik sensus untuk melihat setiap bibit hidup dan mati. Klik lahan untuk rincian per jenis bibit.</p>
+  <div class="maptools" id="tools">
+    <button class="on" data-d="all">Semua desa</button><button data-d="Ilomata">Ilomata (CTI)</button><button data-d="Suka Makmur">Suka Makmur (HML)</button>
+    <span style="width:12px"></span>
+    <button data-t="hidup">Titik hidup</button><button data-t="mati">Titik mati</button>
+  </div>
+  <div class="side">
+    <div id="mapTani" class="map"></div>
+    <div class="card detail" id="detail"><h3>Rincian lahan</h3><p class="empty">Klik salah satu lahan di peta untuk melihat jumlah bibit diterima dan hidup per jenis.</p>
+      <canvas id="chLahan" height="220" style="display:none"></canvas></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="grid g2">
+    <div class="card"><h3>Persentase tumbuh per jenis bibit</h3><p class="sub">Mangga hanya ditanam di Suka Makmur (HML)</p><div class="chart"><canvas id="chJenis"></canvas></div></div>
+    <div class="card"><h3>Sebaran 60 lahan menurut persentase tumbuh</h3><p class="sub">18 lahan tidak menyisakan bibit hidup; tiga lahan CTI bertahan 75–93%</p><div class="chart"><canvas id="chSebar"></canvas></div></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="grid g2">
+    <div class="card"><h3>Air yang sampai ke akar membedakan hasil</h3><p class="sub">Rata-rata persentase tumbuh lahan CTI menurut praktik (wawancara Kobo × sensus)</p><div class="chart lg"><canvas id="chPraktik"></canvas></div></div>
+    <div class="card"><h3>Perbandingan desa dan status kawasan</h3><p class="sub">Persentase tumbuh</p><div class="chart lg"><canvas id="chDesa"></canvas></div></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <h2><span class="tag">3.1.1</span>Petani penerap aktif CSA</h2>
+  <p class="lead">Baseline tetap 45 petani sesuai laporan sebelumnya; seluruhnya sudah menerima bibit dan lahannya dipetakan (43 lahan, 20,74 ha). Target akhir tahun kedua: 50 petani aktif di 25 ha.</p>
+  <div class="grid g2">
+    <div class="card"><h3>Status 45 petani baseline (Oktober 2026)</h3><div class="chart sm"><canvas id="chStatus"></canvas></div>
+      <p class="sub">Memenuhi kriteria: 29 petani, 27 lahan, 15,23 ha (Ilomata 16 petani 11,07 ha; Suka Makmur 13 petani 4,17 ha), sekitar 73% luas lahan baseline.</p></div>
+    <div class="card"><h3>Kriteria minimum penerap aktif CSA</h3>
+      <ol class="list"><li>Lahan terdaftar, terpetakan dengan poligon GPS, dan tercatat menerima bibit agroforestri program</li>
+      <li>Minimal satu bibit program hidup pada sensus terakhir, atau lahan sudah disulam</li>
+      <li>Minimal satu praktik perawatan/adaptasi iklim terverifikasi: penyiraman rutin minimal 1×/minggu saat kemarau, naungan, mulsa (misalnya pelepah pisang), penyiangan, pupuk organik, atau pola tanam campur</li></ol>
+      <p class="sub">Untuk seluruh 66 penerima: 38 petani (17,74 ha) memenuhi kriteria, 8 petani (2,18 ha) perlu verifikasi, 18 petani (6,50 ha) belum memenuhi.</p></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <h2><span class="tag">3.2.1</span>Ke mana bibit pergi?</h2>
+  <p class="lead">Bibit yang masuk ke desa pada 14–16 Mei 2026 dari BPDAS dan CV. Farzana Tirta.</p>
+  <div class="flow">
+    <div class="box"><b>3.943</b>bibit masuk desa</div><div class="arrow">→</div>
+    <div class="box"><b>2.011</b>dibagikan ke 66 petani</div>
+    <div class="box"><b>1.164</b>hidup di persemaian</div>
+    <div class="box"><b>768</b>mati di persemaian</div>
+  </div>
+  <div class="grid g2" style="margin-top:16px">
+    <div class="card"><h3>Hasil sensus 2.011 bibit di lahan</h3><div class="chart sm"><canvas id="chNasib"></canvas></div></div>
+    <div class="card"><h3>747 bibit tidak ditemukan saat sensus</h3><div class="chart sm"><canvas id="chHilang"></canvas></div>
+      <p class="sub">Pada monitoring berikutnya, jumlah bibit yang belum ditanam dan yang hilang ditanyakan terpisah.</p></div>
+  </div>
+  <div class="card" style="margin-top:16px"><h3>Rencana bibit tahun kedua</h3>
+    <ul class="list"><li>1.164 bibit persemaian dibagikan kepada petani yang belum menerima bibit dan petani yang aktif dalam kegiatan PUMK, untuk penyulaman saat musim hujan (Desember 2026–Februari 2027). Jumlah ini memenuhi sekitar 68% kebutuhan penyulaman.</li>
+    <li>Target 1.500 bibit (Q3: 500, Q4: 1.000) disalurkan kepada petani yang aktif mengikuti kegiatan PUMK CTI dan HML.</li>
+    <li>Capaian diukur dari jumlah tanaman yang hidup, diverifikasi melalui sensus tanaman setiap putaran monitoring.</li></ul></div>
+</section>
+
+<section class="reveal">
+  <h2>Kemarau panjang 2026</h2>
+  <div class="grid g2">
+    <figure><img class="zoom" src="assets/img/curah-hujan.png" alt="Curah hujan bulanan dan kelembapan tanah 2026 dibanding normal (CHIRPS, ERA5-Land)"><figcaption>41 hari berturut-turut tanpa hujan; curah hujan Juli–September hanya 10–11% dari normal (Google Earth Engine: CHIRPS, ERA5-Land)</figcaption></figure>
+    <figure><img class="zoom" src="assets/img/kondisi-bibit.jpg" alt="Kondisi bibit di lahan saat sensus"><figcaption>Kondisi bibit di lahan saat sensus tanaman</figcaption></figure>
+  </div>
+</section>
+
+<section class="reveal">
+  <h2>Praktik baik menjaga air</h2>
+  <div class="grid g4">
+    <div class="photo" style="background-image:url('assets/img/foto-1.jpg')"><span>Infus botol bekas di pangkal bibit</span></div>
+    <div class="photo" style="background-image:url('assets/img/foto-pelepah.jpg')"><span>Pelepah pisang kering di pangkal bibit</span></div>
+    <div class="photo" style="background-image:url('assets/img/foto-bak-air.jpg')"><span>Bak penampung air dengan selang</span></div>
+    <div class="photo" style="background-image:url('assets/img/foto-mangga.jpg')"><span>Mangga, jenis paling tahan kering</span></div>
+  </div>
+  <div class="grid g3" style="margin-top:16px">
+    <div class="card"><h3>Penyulaman saat musim hujan</h3><p>Utamakan jenis tahan kering seperti mangga dan alpukat; kurangi pala dan rambutan di lahan tanpa sumber air dekat.</p></div>
+    <div class="card"><h3>Pelatihan instalasi air</h3><p>Bak penampung air, selang atau pipa dari sumber air, dan infus botol di pangkal bibit.</p></div>
+    <div class="card"><h3>Pelatihan perawatan tanaman</h3><p>Mulsa pelepah atau jerami, naungan sementara untuk durian, jadwal siram saat kemarau, serta kompos dan pupuk organik cair.</p></div>
+  </div>
+</section>
+
+</main>
+<footer><div class="in">
+  <span>© 2026 Perkumpulan JAPESDA · Program Pertanian Cerdas Iklim di Desa dampingan JAPESDA, Kabupaten Bone Bolango, Gorontalo</span>
+  <span>Didukung Yayasan Planet Indonesia</span>
+</div></footer>
+<script src="assets/geodata.js"></script>
+<script src="assets/app.js"></script>
+<script>
+
+const G = window.GEO, m = makeMap('mapTani');
+const desa = L.geoJSON(G.desa, {style: {color: '#fff', weight: 2, dashArray: '6 4', fill: false}, interactive: false}).addTo(m);
+const SP = {durian: 'Durian (Durio zibethinus)', alpukat: 'Alpukat (Persea americana)', mangga: 'Mangga (Mangifera indica)', rambutan: 'Rambutan (Nephelium lappaceum)', pala: 'Pala (Myristica fragrans)'};
+let chL = null;
+function showDetail(p) {
+  const el = document.getElementById('detail');
+  el.innerHTML = `<h3>Lahan ${p.id} · ${p.desa}</h3><div class="big">${fmt(p.pct,1)}%</div><p class="sub">persentase tumbuh · ${p.hid} dari ${p.dit} bibit hidup</p>
+  <table class="pp"><tr><td>Luas</td><td class="n">${fmt(p.ha,2)} ha</td></tr><tr><td>Status kawasan</td><td class="n">${p.kaw}</td></tr></table>
+  <div style="height:220px;margin-top:10px"><canvas id="chLahan"></canvas></div>`;
+  const ks = Object.keys(p.sp);
+  if (chL) chL.destroy();
+  chL = new Chart(document.getElementById('chLahan'), {type: 'bar',
+    data: {labels: ks.map(k => k[0].toUpperCase() + k.slice(1)), datasets: [
+      {label: 'Diterima', data: ks.map(k => p.sp[k][0]), backgroundColor: '#ddd6c4', borderRadius: 4},
+      {label: 'Hidup', data: ks.map(k => Math.min(p.sp[k][1], p.sp[k][0])), backgroundColor: C.hutan2, borderRadius: 4}]},
+    options: {plugins: {legend: {position: 'bottom'}}, scales: {x: {grid: {display: false}}, y: {beginAtZero: true, ticks: {precision: 0}}}}});
+}
+let sel = null;
+const lahan = L.geoJSON(G.lahan, {style: f => ({color: '#fff', weight: 1.2, fillColor: pctColor(f.properties.pct), fillOpacity: .8}),
+  onEachFeature: (f, l) => { const p = f.properties;
+    l.bindTooltip(`Lahan ${p.id} · ${fmt(p.pct,1)}%`, {sticky: true});
+    l.on('click', () => { if (sel) lahan.resetStyle(sel); sel = l; l.setStyle({color: '#ffd400', weight: 3}); showDetail(p); });
+  }}).addTo(m);
+const ptsH = L.layerGroup(), ptsM = L.layerGroup();
+G.titik.forEach(t => {
+  const hidup = t[3].toLowerCase() === 'hidup';
+  const c = L.circleMarker([t[1], t[0]], {radius: 3.5, weight: 1, color: '#fff', fillColor: hidup ? '#33c06b' : '#e0522d', fillOpacity: .95});
+  c.bindTooltip(`${t[2]} · ${t[3]}`);
+  c._desa = t[4] === 'I' ? 'Ilomata' : 'Suka Makmur';
+  (hidup ? ptsH : ptsM).addLayer(c);
+});
+m.fitBounds(lahan.getBounds(), {padding: [20, 20]});
+const dots = L.layerGroup(); 
+G.lahan.features.forEach(f => { const b = L.geoJSON(f).getBounds().getCenter(); const p = f.properties;
+  L.circleMarker(b, {radius: 7, color: '#fff', weight: 1.5, fillColor: pctColor(p.pct), fillOpacity: 1}).bindTooltip(`Lahan ${p.id} · ${fmt(p.pct,1)}%`).on('click', e => { m.setView(b, 17); }).addTo(dots)._desa = p.desa; });
+const syncDots = () => { if (m.getZoom() < 15) dots.addTo(m); else m.removeLayer(dots); };
+m.on('zoomend', syncDots); setTimeout(syncDots, 0);
+L.control.layers(m._bases, {'Lahan petani': lahan, 'Titik bibit hidup': ptsH, 'Titik bibit mati': ptsM, 'Batas desa': desa}, {collapsed: true}).addTo(m);
+const lg = L.control({position: 'bottomleft'});
+lg.onAdd = () => { const d = L.DomUtil.create('div', 'legend'); d.innerHTML = '<b>Persentase tumbuh</b><br><i style="background:#1d6b3a"></i>&gt; 50%<br><i style="background:#8fc28a"></i>26–50%<br><i style="background:#efcf87"></i>1–25%<br><i style="background:#b5562f"></i>0%<br><i class="c" style="background:#33c06b"></i>Titik hidup<br><i class="c" style="background:#e0522d"></i>Titik mati'; return d; };
+lg.addTo(m);
+let curD = 'all';
+function applyDesa() {
+  const fg = L.featureGroup();
+  lahan.eachLayer(l => { const ok = curD === 'all' || l.feature.properties.desa === curD;
+    l.setStyle({fillOpacity: ok ? .8 : .08, opacity: ok ? 1 : .2}); if (ok) fg.addLayer(l); });
+  [ptsH, ptsM].forEach(g => g.eachLayer(c => c.setStyle({opacity: (curD === 'all' || c._desa === curD) ? 1 : 0, fillOpacity: (curD === 'all' || c._desa === curD) ? .95 : 0})));
+  dots.eachLayer(c => { const ok = curD === 'all' || c._desa === curD; c.setStyle({opacity: ok ? 1 : 0, fillOpacity: ok ? 1 : 0}); });
+  m.fitBounds(fg.getBounds(), {padding: [20, 20]});
+}
+document.querySelectorAll('#tools button[data-d]').forEach(b => b.onclick = () => {
+  document.querySelectorAll('#tools button[data-d]').forEach(x => x.classList.remove('on')); b.classList.add('on'); curD = b.dataset.d; applyDesa(); });
+document.querySelectorAll('#tools button[data-t]').forEach(b => b.onclick = () => {
+  const g = b.dataset.t === 'hidup' ? ptsH : ptsM; b.classList.toggle('on');
+  if (m.hasLayer(g)) m.removeLayer(g); else g.addTo(m); });
+
+
+// ---- Perkembangan bulanan ----
+const BL = G.bulan, NM = ['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
+const blName = i => { const [b, t] = BL[i].split('/'); return NM[+b - 1] + ' ' + t; };
+let vi = 1, mi = 13, selTs = null;
+const ramp = (v, lo, hi) => { const k = Math.max(0, Math.min(1, (v - lo) / (hi - lo)));
+  const st = [[181,86,47],[239,207,135],[143,194,138],[29,107,58]]; const x = k * 3, i = Math.min(2, Math.floor(x)), f = x - i;
+  const c = st[i].map((a, j) => Math.round(a + (st[i + 1][j] - a) * f)); return `rgb(${c})`; };
+const RNG = [[0.2, 0.8], [-0.15, 0.25]];
+const m2 = makeMap('mapTs');
+L.geoJSON(G.desa, {style: {color: '#fff', weight: 2, dashArray: '6 4', fill: false}, interactive: false}).addTo(m2);
+const lt = L.geoJSON(G.lahan, {style: () => ({color: '#fff', weight: 1, fillOpacity: .9}),
+  onEachFeature: (f, l) => { l.on('click', () => { selTs = f.properties; drawTs(); }); }}).addTo(m2);
+const dots2 = L.layerGroup().addTo(m2);
+G.lahan.features.forEach(f => { const c = L.circleMarker(L.geoJSON(f).getBounds().getCenter(), {radius: 7, color: '#fff', weight: 1.5, fillOpacity: 1});
+  c._p = f.properties; c.on('click', () => { selTs = f.properties; drawTs(); }); dots2.addLayer(c); });
+m2.on('zoomend', () => { if (m2.getZoom() < 15) dots2.addTo(m2); else m2.removeLayer(dots2); });
+m2.fitBounds(lt.getBounds(), {padding: [20, 20]});
+const lg2 = L.control({position: 'bottomleft'}); let lgDiv;
+lg2.onAdd = () => { lgDiv = L.DomUtil.create('div', 'legend'); return lgDiv; }; lg2.addTo(m2);
+function paint() {
+  const [lo, hi] = RNG[vi];
+  lt.eachLayer(l => { const v = (l.feature.properties.ts[mi] || [])[vi]; l.setStyle({fillColor: v == null ? '#999' : ramp(v, lo, hi)});
+    l.bindTooltip(`Lahan ${l.feature.properties.id} · ${vi ? 'NDMI' : 'NDVI'} ${v == null ? '–' : fmt(v, 2)}`, {sticky: true}); });
+  dots2.eachLayer(c => { const v = (c._p.ts[mi] || [])[vi]; c.setStyle({fillColor: v == null ? '#999' : ramp(v, lo, hi)}); });
+  document.getElementById('bulanLbl').textContent = blName(mi);
+  lgDiv.innerHTML = `<b>${vi ? 'NDMI (kelembapan vegetasi)' : 'NDVI (kehijauan)'}</b><br><span style="display:inline-block;width:150px;height:10px;border-radius:5px;background:linear-gradient(90deg,${ramp(lo,lo,hi)},${ramp((lo+hi)/2,lo,hi)},${ramp(hi,lo,hi)})"></span><br><span style="display:flex;justify-content:space-between;width:150px"><span>kering ${lo}</span><span>${hi} basah</span></span>`;
+  if (chTs) { chTs.options.plugins.annotationIdx = mi; chTs.update('none'); }
+}
+let chTs = null;
+const lbl7 = ['Apr', 'Mei', 'Jun', 'Jul', 'Agu', 'Sep', 'Okt'];
+function drawTs() {
+  let a25, a26, ttl, sub;
+  if (selTs) { const t = selTs.ts.map(x => x ? x[vi] : null); a25 = t.slice(0, 7); a26 = t.slice(7);
+    ttl = `Lahan ${selTs.id} · ${selTs.desa}`; sub = `Persentase tumbuh saat sensus: ${fmt(selTs.pct, 1)}%`; }
+  else { const av = vi ? G.ndmiAvg : G.ndviAvg; a25 = av.CTI['2025'].map((v, i) => (v + av.HML['2025'][i]) / 2); a26 = av.CTI['2026'].map((v, i) => (v + av.HML['2026'][i]) / 2);
+    ttl = 'Rata-rata 60 lahan'; sub = 'Klik lahan di peta untuk melihat lahan tertentu'; }
+  document.getElementById('tsTitle').textContent = ttl; document.getElementById('tsSub').textContent = sub;
+  const ds = [{label: '2025', data: a25, borderColor: C.muda, backgroundColor: C.muda, tension: .35, borderWidth: 3, pointRadius: 3},
+              {label: '2026 (tahun bibit ditanam)', data: a26, borderColor: C.tanah, backgroundColor: C.tanah, tension: .35, borderWidth: 3, pointRadius: 4}];
+  if (chTs) { chTs.data.datasets = ds; chTs.options.scales.y.title.text = vi ? 'NDMI' : 'NDVI'; chTs.update(); return; }
+  chTs = new Chart(document.getElementById('chTs'), {type: 'line', data: {labels: lbl7, datasets: ds},
+    options: {plugins: {legend: {position: 'bottom'}, tooltip: {callbacks: {label: c => c.dataset.label + ': ' + fmt(c.raw, 3)}}},
+      scales: {y: {title: {display: true, text: vi ? 'NDMI' : 'NDVI'}}, x: {grid: {display: false}}}}});
+}
+const sl = document.getElementById('slider');
+sl.oninput = () => { mi = +sl.value; paint(); };
+document.querySelectorAll('#tsTools button[data-v]').forEach(b => b.onclick = () => {
+  document.querySelectorAll('#tsTools button[data-v]').forEach(x => x.classList.remove('on')); b.classList.add('on'); vi = +b.dataset.v; paint(); drawTs(); });
+let timer = null; const pb = document.getElementById('play');
+pb.onclick = () => { if (timer) { clearInterval(timer); timer = null; pb.textContent = '▶ Putar'; return; }
+  pb.textContent = '❚❚ Jeda'; if (mi >= 13) mi = -1;
+  timer = setInterval(() => { mi++; if (mi > 13) { clearInterval(timer); timer = null; pb.textContent = '▶ Putar'; mi = 13; } sl.value = mi; paint(); }, 900); };
+drawTs(); paint();
+
+const NB = ['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
+const chH = new Chart(document.getElementById('chHujan'), {data: {labels: NB, datasets: [
+  {type: 'bar', label: 'Hujan 2026', data: G.iklim.CTI.hujan, backgroundColor: NB.map((_, i) => i >= 6 && i <= 8 ? C.tanah : C.hutan2), borderRadius: 4, order: 2},
+  {type: 'line', label: 'Normal', data: G.iklim.CTI.normal, borderColor: C.emas, backgroundColor: C.emas, borderDash: [6, 4], tension: .35, pointRadius: 2, order: 1}]},
+  options: {plugins: {tooltip: {callbacks: {label: c => c.dataset.label + ': ' + (c.raw == null ? 'belum ada data' : fmt(c.raw, 0) + ' mm')}}},
+    scales: {y: {beginAtZero: true, ticks: {callback: v => v + ' mm'}}, x: {grid: {display: false}}}}});
+const chLg = new Chart(document.getElementById('chLengas'), {type: 'line', data: {labels: NB, datasets: [
+  {label: 'Lengas tanah 2026', data: G.iklim.CTI.lengas, borderColor: C.tanah, backgroundColor: 'rgba(181,86,47,.12)', fill: true, tension: .35, borderWidth: 3},
+  {label: 'Normal', data: G.iklim.CTI.lengasN, borderColor: C.emas, borderDash: [6, 4], tension: .35, pointRadius: 2}]},
+  options: {plugins: {tooltip: {callbacks: {label: c => c.dataset.label + ': ' + (c.raw == null ? '–' : fmt(c.raw, 3))}}}, scales: {x: {grid: {display: false}}}}});
+document.querySelectorAll('#tabIk button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('#tabIk button').forEach(x => x.classList.remove('on')); b.classList.add('on'); const d = G.iklim[b.dataset.d];
+  chH.data.datasets[0].data = d.hujan; chH.data.datasets[1].data = d.normal; chH.update();
+  chLg.data.datasets[0].data = d.lengas; chLg.data.datasets[1].data = d.lengasN; chLg.update(); });
+
+new Chart(document.getElementById('chJenis'), {type: 'bar',
+  data: {labels: ['Mangga', 'Alpukat', 'Durian', 'Rambutan', 'Pala'], datasets: [{data: [30.0, 17.2, 14.3, 4.5, 0.9],
+    backgroundColor: [C.hutan, C.hutan2, C.daun, C.emas, C.tanah], borderRadius: 6}]},
+  options: {indexAxis: 'y', plugins: {legend: {display: false}, tooltip: {callbacks: {label: c => fmt(c.raw,1) + '%'}}},
+    scales: {x: {beginAtZero: true, ticks: {callback: v => v + '%'}}, y: {grid: {display: false}}}}});
+new Chart(document.getElementById('chSebar'), {type: 'bar',
+  data: {labels: ['0%', '1–25%', '26–50%', '> 50%'], datasets: [{data: [18, 30, 8, 4], backgroundColor: ['#b5562f', '#efcf87', '#8fc28a', '#1d6b3a'], borderRadius: 6}]},
+  options: {plugins: {legend: {display: false}, tooltip: {callbacks: {label: c => c.raw + ' lahan'}}}, scales: {y: {beginAtZero: true, ticks: {precision: 0}}, x: {grid: {display: false}}}}});
+new Chart(document.getElementById('chPraktik'), {type: 'bar',
+  data: {labels: [['Frekuensi siram', '≥4× per minggu'], ['', '1–3× per minggu'], ['Cara siram', 'Selang/pipa'], ['', 'Manual (jeriken)'], ['Sumber air', 'Dekat'], ['', 'Jauh'], ['Naungan', 'Ada'], ['', 'Tidak ada']],
+    datasets: [{data: [43, 9, 34, 16, 28, 14, 27, 17], backgroundColor: [C.hutan, C.emas2, C.hutan, C.emas2, C.hutan, C.emas2, C.hutan, C.emas2], borderRadius: 5}]},
+  options: {indexAxis: 'y', plugins: {legend: {display: false}, tooltip: {callbacks: {label: c => c.raw + '%'}}},
+    scales: {x: {beginAtZero: true, max: 50, ticks: {callback: v => v + '%'}}, y: {grid: {display: false}}}}});
+new Chart(document.getElementById('chDesa'), {type: 'bar',
+  data: {labels: ['PUMK CTI (Ilomata)', 'PUMK HML (Suka Makmur)', 'Lahan di APL', 'Lahan di HPT'], datasets: [{data: [15.8, 12.2, 18.4, 8.2],
+    backgroundColor: [C.hutan2, C.emas, C.daun, C.tanah], borderRadius: 6}]},
+  options: {plugins: {legend: {display: false}, tooltip: {callbacks: {label: c => fmt(c.raw,1) + '%'}}}, scales: {y: {beginAtZero: true, ticks: {callback: v => v + '%'}}, x: {grid: {display: false}}}}});
+new Chart(document.getElementById('chStatus'), {type: 'doughnut',
+  data: {labels: ['Memenuhi kriteria (29)', 'Perlu verifikasi (2)', 'Belum memenuhi (14)'], datasets: [{data: [29, 2, 14], backgroundColor: [C.hutan2, C.emas, C.tanah], borderWidth: 2}]},
+  options: {cutout: '60%', plugins: {legend: {position: 'right'}}}});
+new Chart(document.getElementById('chNasib'), {type: 'doughnut',
+  data: {labels: ['Hidup (292)', 'Mati, ditemukan saat sensus (972)', 'Tidak ditemukan (747)'], datasets: [{data: [292, 972, 747], backgroundColor: [C.hutan2, C.tanah, C.abu], borderWidth: 2}]},
+  options: {cutout: '58%', plugins: {legend: {position: 'right'}}}});
+new Chart(document.getElementById('chHilang'), {type: 'bar',
+  data: {labels: ['Dilaporkan mati petani,\ntidak ditemukan', 'Belum terverifikasi', 'Belum dapat dijelaskan'], datasets: [{data: [194, 108, 487], backgroundColor: [C.tanah, C.emas, C.abu], borderRadius: 6}]},
+  options: {indexAxis: 'y', plugins: {legend: {display: false}, tooltip: {callbacks: {label: c => c.raw + ' bibit'}}}, scales: {y: {grid: {display: false}}}}});
+
+</script>
+</body>
+</html>

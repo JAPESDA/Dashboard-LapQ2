@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hutan Desa Ilomata · Dashboard Program CSA JAPESDA</title>
+<meta name="description" content="Dashboard capaian Program Pertanian Cerdas Iklim JAPESDA di Desa Ilomata dan Suka Makmur, Kuartal II Tahun Kedua (Juli–Oktober 2026).">
+<link rel="icon" href="assets/img/logo-japesda.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="ps">
+<header class="topbar"><div class="in">
+  <a class="brand" href="index.html"><img src="assets/img/logo-japesda.png" alt="JAPESDA"><span>Dashboard Program CSA<small>Desa Ilomata &amp; Suka Makmur · Q2 Tahun Kedua</small></span></a>
+  <button class="burger" aria-label="Menu">☰</button>
+  <nav class="nav"><a href="index.html" data-p="index">Ringkasan</a><a href="dana-ketahanan.html" data-p="dana">Pokja Dana Ketahanan & Ekonomi</a><a href="smart-patrol.html" data-p="patrol">Pokja SMART Patrol</a><a href="pertanian.html" data-p="tani">Pokja Pertanian</a><a href="perhutanan-sosial.html" data-p="ps">Hutan Desa</a></nav>
+</div></header>
+<div class="hero" style="background-image:url('assets/img/peta-hutan-desa.jpg')"><div class="in">
+  <span class="kicker">Perhutanan Sosial · LPHD Lestari Ilomata</span>
+  <h1>Usulan Hutan Desa Ilomata 66,31 hektar</h1>
+  <p>Dokumen pengajuan lengkap, LPHD terbentuk, dan verifikasi teknis lapangan telah dilaksanakan bersama Direktorat PKPS.</p>
+  <div class="meta">Periode pelaporan: 1 Juli – 31 Oktober 2026 · Sumber: Laporan Perkembangan Kuartal II Tahun Kedua JAPESDA</div>
+</div></div>
+<main>
+
+<section class="reveal">
+  <h2><span class="tag">Output 4</span>Pengusulan Hutan Desa Ilomata</h2>
+  <p class="lead">Masyarakat Ilomata mengusulkan pengelolaan kawasan Hutan Produksi Terbatas (HPT) melalui skema perhutanan sosial. Areal usulan 66,31 ha adalah luasan PIAPS HPT yang disetujui KPH setelah menyisihkan zona penyangga TN Bogani Nani Wartabone.</p>
+  <div class="grid g4">
+    <div class="card kpi hutan"><div class="lbl">Areal usulan Hutan Desa</div>
+<div class="val"><span data-count="66.31" data-dec="2" data-pre="" data-suf="">0</span><small>ha</small></div><div class="note">Peta Areal Permohonan Persetujuan HD</div></div>
+    <div class="card kpi emas"><div class="lbl">Kawasan HPT Ilomata</div>
+<div class="val"><span data-count="123.89" data-dec="2" data-pre="" data-suf="">0</span><small>ha</small></div><div class="note">Luas indikatif target pengusulan</div></div>
+    <div class="card kpi "><div class="lbl">Pengurus LPHD</div>
+<div class="val"><span data-count="20" data-dec="0" data-pre="" data-suf="">0</span></div><div class="note">Disahkan 18 September 2026</div></div>
+    <div class="card kpi tanah"><div class="lbl">Penerima manfaat</div>
+<div class="val"><span data-count="50" data-dec="0" data-pre="" data-suf="">0</span><small>KK</small></div><div class="note">KK petani penggarap</div></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <h2>Peta areal usulan dan lahan petani dampingan</h2>
+  <p class="lead">9 dari 39 lahan petani PUMK CTI berada di kawasan HPT seluas 5,44 ha; 4,59 ha di antaranya masuk areal usulan Hutan Desa. Lahan petani PUMK HML tidak berada di kawasan HPT. Klik lahan untuk melihat luasnya.</p>
+  <div class="maptools" id="tools2"><button class="on" data-l="hpt">Kawasan HPT</button><button class="on" data-l="hd">Usulan Hutan Desa</button><button class="on" data-l="lahan">Lahan petani di HPT</button><button data-l="lain">Lahan petani lainnya</button><button data-l="tn">Batas TNBNW</button></div>
+  <div id="mapPS" class="map"></div>
+</section>
+
+<section class="reveal">
+  <div class="grid g2">
+    <div class="card"><h3>Lahan petani CTI di kawasan HPT</h3><p class="sub">Luas (ha) hasil tumpang susun poligon lahan dengan peta areal usulan</p><div class="chart sm"><canvas id="chHPT"></canvas></div>
+      <p class="sub">Hampir semua lahan petani dampingan di HPT sudah terakomodasi dalam usulan. Bagian lahan di luar areal usulan hanya sekitar 0,85 ha pada 2 lahan; aksesnya diatur oleh Ketua LPHD secara teknis di lapangan, dan batasnya akan diverifikasi bersama KPH Wilayah VII Bone Bolango.</p></div>
+    <div class="card"><h3>Kelengkapan dokumen pengajuan</h3>
+      <ul class="list"><li>Peta Areal Permohonan Persetujuan Hutan Desa seluas 66,31 ha</li><li>Peraturan Desa (Perdes)</li><li>Keputusan Kepala Desa tentang Struktur Pengurus LPHD</li><li>Pakta Integritas bebas konflik dan bebas sawit/tambang</li><li>Daftar 50 KK Petani Penggarap Penerima Manfaat</li><li>Surat Permohonan Persetujuan Pengelolaan HD Lestari Ilomata</li></ul></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="grid g2">
+    <div class="card"><h3>Perjalanan usulan</h3><ul class="timeline">
+      <li><div class="d">Q2</div>Tim JAPESDA bersama KPH VII Bone Bolango dan Pemerintah Desa Ilomata menghimpun dan memverifikasi paket dokumen</li>
+      <li><div class="d">18 September 2026</div>LPHD Lestari Ilomata disahkan, 20 pengurus (pemuda, tokoh masyarakat, kelompok perempuan PUMK CTI)</li>
+      <li><div class="d">Q2 (lebih cepat dari target Q3)</div>Berkas diserahkan Kepala KPH VII ke Balai Perhutanan Sosial Manado untuk diunggah ke portal Kementerian Kehutanan</li>
+      <li><div class="d">1–2 Desember 2026</div>Verifikasi teknis lapangan bersama Balai PS Manado, Direktorat PKPS, dan KPH Wilayah VII</li>
+      <li class="next"><div class="d">Saat ini</div>Usulan diverifikasi di Direktorat PKPS Kementerian Kehutanan</li></ul></div>
+    <div class="card"><h3>LPHD dan PUMK CTI</h3>
+      <p><b>LPHD Lestari Ilomata</b> akan mengelola areal Hutan Desa setelah persetujuan terbit.</p>
+      <p><b>PUMK CTI</b> berfungsi sebagai ruang belajar bersama antarpetani dan fondasi usaha bersama berbasis konservasi, termasuk Dana Ketahanan dan Tim SMART Patrol.</p>
+      <h3 style="margin-top:16px">Sinergi Perhutanan Sosial dan SMART Patrol</h3>
+      <p>Hutan Desa memberi kepastian hak kelola bagi petani sekaligus menyelaraskan rute SMART Patrol sebagai sarana pengawasan tata batas. Masyarakat memperoleh akses ekonomi legal Hasil Hutan Bukan Kayu (HHBK), sementara taman nasional terlindungi dari pembukaan lahan.</p></div>
+  </div>
+</section>
+
+</main>
+<footer><div class="in">
+  <span>© 2026 Perkumpulan JAPESDA · Program Pertanian Cerdas Iklim di Desa dampingan JAPESDA, Kabupaten Bone Bolango, Gorontalo</span>
+  <span>Didukung Yayasan Planet Indonesia</span>
+</div></footer>
+<script src="assets/geodata.js"></script>
+<script src="assets/app.js"></script>
+<script>
+
+const G = window.GEO, m = makeMap('mapPS');
+const desa = L.geoJSON(G.desa, {style: {color: '#fff', weight: 2, dashArray: '6 4', fill: false}, interactive: false}).addTo(m);
+const L_ = {};
+L_.tn = L.geoJSON(G.tn, {style: {color: '#7fd18b', weight: 2, fillOpacity: .05}, interactive: false});
+L_.hpt = L.geoJSON(G.hpt, {style: {color: '#f1c232', weight: 2.5, fillColor: '#f1c232', fillOpacity: .15}}).addTo(m);
+L_.hpt.eachLayer(l => l.bindTooltip('Hutan Produksi Terbatas (HPT) · 123,89 ha', {sticky: true}));
+L_.hd = L.geoJSON(G.hd, {style: {color: '#2ee59d', weight: 3, fillColor: '#2ee59d', fillOpacity: .22}}).addTo(m);
+L_.hd.eachLayer(l => l.bindTooltip('Usulan Hutan Desa LPHD Lestari Ilomata · 66,31 ha', {permanent: true, direction: 'center', className: 'hd-label'}));
+const inH = f => f.properties.kaw === 'HPT' || (f.properties.kawasan && f.properties.kawasan.HPT > 0);
+const pop = p => `<h4>Lahan ${p.id}</h4>Desa ${p.desa} · ${fmt(p.ha,2)} ha<br>Di kawasan HPT: ${fmt((p.kawasan||{}).HPT||0,2)} ha<br>Di areal usulan HD: ${fmt(p.hd||0,2)} ha<br>Persentase tumbuh bibit: ${fmt(p.pct,1)}%`;
+L_.lahan = L.geoJSON(G.lahan, {filter: inH, style: {color: '#fff', weight: 2, fillColor: '#ff6b3d', fillOpacity: .85}, onEachFeature: (f, l) => l.bindPopup(pop(f.properties))}).addTo(m);
+L_.lain = L.geoJSON(G.lahan, {filter: f => !inH(f), style: {color: '#fff', weight: 1, fillColor: '#9fb4c7', fillOpacity: .7}, onEachFeature: (f, l) => l.bindPopup(pop(f.properties))});
+m.fitBounds(L_.hpt.getBounds().extend(L_.lahan.getBounds()), {padding: [30, 30]});
+const lg = L.control({position: 'bottomleft'});
+lg.onAdd = () => { const d = L.DomUtil.create('div', 'legend'); d.innerHTML = '<i style="background:#2ee59d;opacity:.7"></i>Usulan Hutan Desa (66,31 ha)<br><i style="background:#f1c232;opacity:.6"></i>Kawasan HPT (123,89 ha)<br><i style="background:#ff6b3d"></i>Lahan petani di HPT (9)<br><i style="background:#9fb4c7"></i>Lahan petani lainnya'; return d; };
+lg.addTo(m);
+L.control.layers(m._bases, {}, {collapsed: true}).addTo(m);
+document.querySelectorAll('#tools2 button').forEach(b => b.onclick = () => {
+  const g = L_[b.dataset.l]; b.classList.toggle('on'); if (m.hasLayer(g)) m.removeLayer(g); else g.addTo(m); });
+new Chart(document.getElementById('chHPT'), {type: 'bar',
+  data: {labels: ['Lahan petani di HPT'], datasets: [
+    {label: 'Masuk areal usulan', data: [4.59], backgroundColor: C.hutan2},
+    {label: 'Di luar areal usulan', data: [0.85], backgroundColor: C.emas}]},
+  options: {indexAxis: 'y', plugins: {tooltip: {callbacks: {label: c => c.dataset.label + ': ' + fmt(c.raw,2) + ' ha'}}},
+    scales: {x: {stacked: true, ticks: {callback: v => v + ' ha'}}, y: {stacked: true, display: false}}}});
+
+</script>
+</body>
+</html>

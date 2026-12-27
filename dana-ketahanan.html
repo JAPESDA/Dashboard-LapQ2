@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pokja Dana Ketahanan & Ekonomi · Dashboard Program CSA JAPESDA</title>
+<meta name="description" content="Dashboard capaian Program Pertanian Cerdas Iklim JAPESDA di Desa Ilomata dan Suka Makmur, Kuartal II Tahun Kedua (Juli–Oktober 2026).">
+<link rel="icon" href="assets/img/logo-japesda.png">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body data-page="dana">
+<header class="topbar"><div class="in">
+  <a class="brand" href="index.html"><img src="assets/img/logo-japesda.png" alt="JAPESDA"><span>Dashboard Program CSA<small>Desa Ilomata &amp; Suka Makmur · Q2 Tahun Kedua</small></span></a>
+  <button class="burger" aria-label="Menu">☰</button>
+  <nav class="nav"><a href="index.html" data-p="index">Ringkasan</a><a href="dana-ketahanan.html" data-p="dana">Pokja Dana Ketahanan & Ekonomi</a><a href="smart-patrol.html" data-p="patrol">Pokja SMART Patrol</a><a href="pertanian.html" data-p="tani">Pokja Pertanian</a><a href="perhutanan-sosial.html" data-p="ps">Hutan Desa</a></nav>
+</div></header>
+<div class="hero" style="background-image:url('assets/img/rapat-hml.jpg')"><div class="in">
+  <span class="kicker">Pokja Dana Ketahanan & Ekonomi</span>
+  <h1>Simpanan anggota tumbuh 56,3% di tengah kemarau</h1>
+  <p>Anggota PUMK tetap menabung meski panen terganggu cuaca ekstrem. Perempuan menjadi penggerak utama Dana Ketahanan.</p>
+  <div class="meta">Periode pelaporan: 1 Juli – 31 Oktober 2026 · Sumber: Laporan Perkembangan Kuartal II Tahun Kedua JAPESDA</div>
+</div></div>
+<main>
+
+<section class="reveal">
+  <h2><span class="tag">Output 1</span>Penguatan ketahanan ekonomi PUMK</h2>
+  <p class="lead">Pokja Dana Ketahanan dan Ekonomi mengelola simpanan anggota, layanan pinjaman, dan persiapan unit usaha bergulir di PUMK CTI (Ilomata) dan PUMK HML (Suka Makmur).</p>
+  <div class="grid g4">
+    <div class="card kpi hutan"><div class="lbl">Anggota PUMK</div>
+<div class="val"><span data-count="166" data-dec="0" data-pre="" data-suf="">0</span></div><div class="note">Baseline 161 + 5 anggota baru (100% target Q2)</div></div>
+    <div class="card kpi emas"><div class="lbl">Total simpanan anggota</div>
+<div class="val"><span data-count="48.33" data-dec="2" data-pre="Rp" data-suf="">0</span><small>juta</small></div><div class="note">Per 31 Oktober 2026</div></div>
+    <div class="card kpi "><div class="lbl">Pertumbuhan simpanan</div>
+<div class="val"><span data-count="56.3" data-dec="1" data-pre="+" data-suf="%">0</span></div><div class="note">Dari baseline Rp30,93 juta (target tahunan 30%)</div></div>
+    <div class="card kpi tanah"><div class="lbl">Saldo kas Dana Ketahanan</div>
+<div class="val"><span data-count="45.96" data-dec="2" data-pre="Rp" data-suf="">0</span><small>juta</small></div><div class="note">Naik Rp18 juta dari Rp27,96 juta</div></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="grid g2">
+    <div class="card"><h3>Simpanan anggota per PUMK</h3><p class="sub">30 Juni vs 31 Oktober 2026 (juta rupiah)</p>
+      <div class="tabs" id="tabSimp"><button class="on" data-k="all">Kedua PUMK</button><button data-k="cti">CTI</button><button data-k="hml">HML</button></div>
+      <div class="chart"><canvas id="chSimp"></canvas></div></div>
+    <div class="card"><h3>Komposisi keuangan Dana Ketahanan</h3><p class="sub">Indikator diukur dari total simpanan anggota, bukan saldo kas</p>
+      <table><thead><tr><th>Komponen (Rp)</th><th class="n">30 Jun</th><th class="n">31 Okt</th><th class="n">Perubahan</th></tr></thead><tbody>
+      <tr><td>Total simpanan anggota</td><td class="n">30.930.000</td><td class="n">48.330.000</td><td class="n up">+17.400.000</td></tr>
+      <tr><td>Piutang pinjaman</td><td class="n">3.100.000</td><td class="n">2.500.000</td><td class="n dn">−600.000</td></tr>
+      <tr><td>Saldo kas Dana Ketahanan</td><td class="n">27.960.000</td><td class="n">45.960.000</td><td class="n up">+18.000.000</td></tr>
+      <tr><td>Aset kelompok (jasa pinjaman)</td><td class="n">130.000</td><td class="n">130.000</td><td class="n">0</td></tr>
+      </tbody></table>
+      <p class="sub" style="margin-top:12px">Saldo kas + piutang = simpanan anggota + jasa pinjaman (Rp48.460.000). Kenaikan simpanan berasal dari setoran Rp18,5 juta dikurangi dua penarikan Rp1,1 juta di CTI.</p></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <div class="grid g3">
+    <div class="callout"><h3>Perempuan penggerak ketahanan ekonomi</h3>
+      <div class="num" data-count="80" data-suf="%">0</div><p>nilai simpanan berasal dari anggota perempuan</p>
+      <div class="num" data-count="30" data-suf=" dari 44">0</div><p>penabung adalah perempuan</p></div>
+    <div class="card"><h3>Jenis simpanan</h3><p class="sub">Porsi Simpanan Sukarela terhadap total simpanan</p><div class="chart sm"><canvas id="chSuka"></canvas></div></div>
+    <figure><img class="zoom" src="assets/img/perempuan.jpg" alt="Perempuan penggerak Dana Ketahanan"><figcaption>Perempuan penggerak Dana Ketahanan</figcaption></figure>
+  </div>
+</section>
+
+<section class="reveal">
+  <h2><span class="tag">1.1.3 · 3.1.3</span>Unit usaha dan produk unggulan</h2>
+  <p class="lead">Target 4 unit usaha baru dibiayai modal bergulir pada Q4 (Februari–April 2027). Saat ini kelompok usaha (3–5 orang) menyusun proposal bisnis sederhana dan draf SOP dana bergulir.</p>
+  <div class="grid g2">
+    <div class="card"><h3>7 calon kelompok usaha</h3><p class="sub">Rincian pengelola, modal, bahan baku, dan pemasaran disampaikan pada periode berikutnya</p>
+      <p><b>Desa Ilomata (4)</b></p><div class="chips"><span class="chip">Kopra</span><span class="chip">Kemiri</span><span class="chip">Gula aren cair</span><span class="chip">Pembibitan</span></div>
+      <p><b>Desa Suka Makmur (3)</b></p><div class="chips"><span class="chip g">Gula aren cair</span><span class="chip g">Keripik pisang</span><span class="chip g">Minyak kelapa</span></div></div>
+    <div class="card"><h3>Produk unggulan desa</h3><p class="sub">Target masuk minimal 1 gerai kabupaten/provinsi pada akhir tahun kedua</p>
+      <ul class="list"><li>Q2: penyempurnaan kemasan dan merek dagang gula aren cair, keripik pisang, dan minyak kelapa</li>
+      <li>Q3: penetrasi ke gerai ritel seiring pulihnya pasokan bahan baku pasca-kemarau</li>
+      <li>Tantangan: pasokan aren, pisang, dan kelapa terbatas saat kemarau; difasilitasi kerja sama antarpetani bahan baku</li></ul></div>
+  </div>
+</section>
+
+<section class="reveal">
+  <h2>Risiko keuangan dan pengendaliannya</h2>
+  <div class="grid g2">
+    <div class="card"><h3>Risiko yang perlu dipantau</h3>
+      <ul class="list"><li>Tiga penabung terbesar memegang lebih dari separuh simpanan di masing-masing PUMK</li>
+      <li>Dua pinjaman CTI senilai total Rp2,5 juta belum diangsur sejak Januari 2026</li>
+      <li>Partisipasi menabung Pokja SMART Patrol (kedua desa) serta Pokja Pertanian dan Dana Ketahanan di HML masih di bawah 10%</li></ul></div>
+    <div class="card"><h3>Upaya perbaikan</h3>
+      <ul class="list"><li>Menahan perluasan layanan pinjaman sampai pinjaman berjalan CTI memiliki jadwal angsuran tertulis</li>
+      <li>SOP dana bergulir memuat batas pinjaman, penilaian kemampuan bayar, cadangan likuiditas, dan tahapan penanganan pinjaman bermasalah</li>
+      <li>Mengaktifkan kembali Simpanan Wajib di setiap rapat bulanan; koordinator pokja memotivasi anggota menabung</li>
+      <li>Memantau konsentrasi simpanan setiap rapat bulanan</li></ul></div>
+  </div>
+</section>
+
+</main>
+<footer><div class="in">
+  <span>© 2026 Perkumpulan JAPESDA · Program Pertanian Cerdas Iklim di Desa dampingan JAPESDA, Kabupaten Bone Bolango, Gorontalo</span>
+  <span>Didukung Yayasan Planet Indonesia</span>
+</div></footer>
+
+<script src="assets/app.js"></script>
+<script>
+
+const D = {all: [30.93, 48.33], cti: [28.87, 40.82], hml: [2.06, 7.51]};
+const lbl = {all: 'Kedua PUMK', cti: 'PUMK CTI (+41,4%)', hml: 'PUMK HML (+264,6%)'};
+const ch = new Chart(document.getElementById('chSimp'), {type: 'bar',
+  data: {labels: ['30 Juni 2026', '31 Oktober 2026'], datasets: [{label: lbl.all, data: D.all, backgroundColor: [C.abu, C.hutan2], borderRadius: 8, maxBarThickness: 90}]},
+  options: {plugins: {legend: {display: false}, tooltip: {callbacks: {label: c => 'Rp' + fmt(c.raw, 2) + ' juta'}}},
+    scales: {y: {beginAtZero: true, ticks: {callback: v => 'Rp' + v + ' jt'}}, x: {grid: {display: false}}}}});
+document.querySelectorAll('#tabSimp button').forEach(b => b.onclick = () => {
+  document.querySelectorAll('#tabSimp button').forEach(x => x.classList.remove('on')); b.classList.add('on');
+  ch.data.datasets[0].data = D[b.dataset.k]; ch.data.datasets[0].label = lbl[b.dataset.k]; ch.update(); });
+new Chart(document.getElementById('chSuka'), {type: 'bar',
+  data: {labels: ['PUMK CTI', 'PUMK HML'], datasets: [
+    {label: 'Simpanan Sukarela', data: [85, 71], backgroundColor: C.emas, borderRadius: 6},
+    {label: 'Pokok + Wajib', data: [15, 29], backgroundColor: C.muda, borderRadius: 6}]},
+  options: {indexAxis: 'y', plugins: {tooltip: {callbacks: {label: c => c.dataset.label + ': ' + c.raw + '%'}}},
+    scales: {x: {stacked: true, max: 100, ticks: {callback: v => v + '%'}}, y: {stacked: true, grid: {display: false}}}}});
+
+</script>
+</body>
+</html>
